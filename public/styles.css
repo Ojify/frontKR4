@@ -1,0 +1,246 @@
+/* === Общие настройки === */
+* {
+  font: 18px/1.7 "Noto Serif JP", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  box-sizing: border-box;
+  color: #e0d7ff;
+}
+
+body {
+  margin: 0;
+  background: #1a1025;
+}
+
+/* === Шапка === */
+.site-header {
+  background: linear-gradient(145deg, #2d1b4e 0%, #1e1035 100%);
+  border-bottom: 1px solid #4c2d8a;
+  box-shadow: 0 2px 15px rgba(147, 51, 234, 0.15);
+}
+
+.site-header h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 400;
+  color: #c084fc;
+  margin: 0;
+  padding: 2rem;
+  text-align: center;
+  letter-spacing: 0.03em;
+  text-shadow: 0 0 15px rgba(192, 132, 252, 0.3);
+}
+
+/* === Навигация === */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 0.8rem 1rem 1.5rem;
+  flex-wrap: wrap;
+}
+
+nav .button {
+  background: rgba(76, 45, 138, 0.3);
+  border: 1px solid #7c3aed;
+  color: #c4b5fd;
+  padding: 0.7rem 1.8rem;
+  border-radius: 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  backdrop-filter: blur(5px);
+}
+
+nav .button:hover {
+  background: rgba(124, 58, 237, 0.5);
+  border-color: #a78bfa;
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+/* === Основной контент === */
+.products-area {
+  max-width: 1280px;
+  margin: 2rem auto;
+  background: rgba(30, 16, 53, 0.7);
+  backdrop-filter: blur(15px);
+  padding: 2rem;
+  border-radius: 24px;
+  box-shadow: 0 4px 25px rgba(147, 51, 234, 0.15);
+  border: 1px solid rgba(76, 45, 138, 0.4);
+}
+
+/* === Карточки товаров === */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.8rem;
+  margin-block: 2rem;
+}
+
+.product-card {
+  background: rgba(42, 24, 78, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(147, 51, 234, 0.1);
+  border: 1px solid #4c2d8a;
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(147, 51, 234, 0.25);
+  border-color: #7c3aed;
+}
+
+.product-card__content {
+  padding: 1.8rem;
+}
+
+.product-card__title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #c084fc;
+  margin: 0 0 0.6rem;
+}
+
+.product-card__category {
+  display: inline-block;
+  background: rgba(76, 45, 138, 0.4);
+  color: #c4b5fd;
+  padding: 0.3rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-right: 0.6rem;
+  margin-bottom: 0.6rem;
+  border: 1px solid #6d28d9;
+}
+
+.product-card__amount {
+  display: inline-block;
+  background: rgba(76, 45, 138, 0.2);
+  color: #c4b5fd;
+  padding: 0.3rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px dashed #5b21b6;
+}
+
+.product-card__description {
+  color: #a78bfa;
+  margin: 1rem 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.product-card__price {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #a78bfa;
+  margin: 0.5rem 0 1.2rem;
+}
+
+/* Кнопки в карточках */
+.product-card button {
+  background: rgba(109, 40, 217, 0.3);
+  border: 1px solid #7c3aed;
+  color: #ddd6fe;
+  padding: 0.5rem 1.2rem;
+  border-radius: 2rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin-right: 0.5rem;
+}
+
+.product-card button:hover {
+  background: rgba(124, 58, 237, 0.5);
+  border-color: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.3);
+}
+
+/* === Форма добавления / напоминаний === */
+.add-product-form {
+  background: rgba(30, 16, 53, 0.6);
+  backdrop-filter: blur(10px);
+  padding: 2rem;
+  border-radius: 20px;
+  margin-bottom: 2rem;
+  border: 1px solid #4c2d8a;
+}
+
+.add-product-form h3 {
+  color: #c084fc;
+  font-size: 1.4rem;
+  margin-top: 0;
+}
+
+.add-product-form .input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: rgba(42, 24, 78, 0.6);
+  border: 1px solid #5b21b6;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #e0d7ff;
+  transition: border-color 0.3s;
+}
+
+.add-product-form .input:focus {
+  outline: none;
+  border-color: #8b5cf6;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.2);
+}
+
+.add-product-form .input::placeholder {
+  color: #7e6b9a;
+}
+
+.add-product-form .button.primary {
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 2.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.add-product-form .button.primary:hover {
+  background: #6d28d9;
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.4);
+}
+
+/* === Подвал === */
+.site-footer {
+  text-align: center;
+  padding: 2rem;
+  background: rgba(30, 16, 53, 0.8);
+  color: #8b5cf6;
+  margin-top: 3rem;
+  border-top: 1px solid #4c2d8a;
+  font-size: 0.95rem;
+}
+
+/* === Карточки пользователей (админка) === */
+.user-list .product-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem 2rem;
+}
+
+/* === Адаптивность === */
+@media (max-width: 768px) {
+  .products-area {
+    padding: 1rem;
+    margin: 1rem;
+  }
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+}
